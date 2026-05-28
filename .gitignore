@@ -1,0 +1,6 @@
+sim/work/
+sim/regress_logs/
+sim/transcript
+sim/*.log
+*.wlf
+*.ucdb
