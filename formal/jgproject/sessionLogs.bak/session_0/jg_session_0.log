@@ -1,0 +1,555 @@
+# ----------------------------------------
+# Jasper Version Info
+# tool      : Jasper 2025.12
+# platform  : Linux 4.18.0-553.126.1.el8_10.x86_64
+# version   : 2025.12p002 64 bits
+# build date: 2026.02.24 13:13:22 UTC
+# ----------------------------------------
+# started   : 2026-06-03 08:24:17 EDT
+# hostname  : grendel53.ece.ncsu.edu.(none)
+# pid       : 357298
+# arguments : '-style' 'windows' '-label' 'session_0' '-console' '//127.0.0.1:38349' '-exitonerror' '-data' 'AAAAwnicY2AAAUYgtqn///8/A4T7AEIz2DAyoAIQnwlVJLABhWZgYEVIMgMxD4MuQxJDIkMJQzJDBpAvw5APhvEMaUCyiCEXKJfDoAeWzwHKawHVg0RygLLlQFWlDHkMxUCyAAhB6ksYUhlSgOL+DMFgOwBTNxcb' '-bridge_url' '152.14.98.103:44323' '-proj' '/mnt/ncsudrive/i/idatta2/ooo_engine_uvm/formal/jgproject/sessionLogs/session_0' '-init' '-hidden' '/mnt/ncsudrive/i/idatta2/ooo_engine_uvm/formal/jgproject/.tmp/.initCmds.tcl' 'ooo_formal.tcl' '-hidden' '/mnt/ncsudrive/i/idatta2/ooo_engine_uvm/formal/jgproject/.tmp/.postCmds.tcl'
+
+Any disclosure about the Cadence Design Systems software or its use
+model to any third party violates the written Non-Disclosure Agreement
+between Cadence Design Systems, Inc. and the customer.
+
+THIS SOFTWARE CONTAINS CONFIDENTIAL INFORMATION AND TRADE SECRETS OF
+CADENCE DESIGN SYSTEMS, INC. USE, DISCLOSURE, OR REPRODUCTION IS
+PROHIBITED WITHOUT THE PRIOR EXPRESS WRITTEN PERMISSION OF CADENCE
+DESIGN SYSTEMS, INC.
+
+Copyright (C) 2000-2025 Cadence Design Systems, Inc. All Rights
+Reserved.  Unpublished -- rights reserved under the copyright laws of
+the United States.
+
+This product includes software developed by others and redistributed
+according to license agreement. See doc/third_party_readme.txt for
+further details.
+
+RESTRICTED RIGHTS LEGEND
+
+Use, duplication, or disclosure by the Government is subject to
+restrictions as set forth in subparagraph (c) (1) (ii) of the Rights in
+Technical Data and Computer Software clause at DFARS 252.227-7013 or
+subparagraphs (c) (1) and (2) of Commercial Computer Software -- Restricted
+Rights at 48 CFR 52.227-19, as applicable.
+
+
+                          Cadence Design Systems, Inc.
+                          2655 Seely Avenue
+                          San Jose, CA 95134
+                          Phone: 408.943.1234
+
+For technical assistance visit http://support.cadence.com.
+
+Jasper Apps Analysis Session - /mnt/ncsudrive/i/idatta2/ooo_engine_uvm/formal/jgproject/sessionLogs/session_0
+
+INFO: successfully checked out license "jasper_fao".
+INFO: reading configuration file "/mnt/ncsudrive/i/idatta2/.config/cadence/jasper.conf".
+% # ─── OoO Engine Formal Verification ─────────────────────────
+% clear -all
+INFO (IPF121): Cleared environment completely for new design analysis.
+% 
+% # ─── Read RTL ────────────────────────────────────────────────
+% analyze -sv12 \
+  ../rtl/ooo_pkg.sv \
+  ../rtl/arch_reg_file.sv \
+  ../rtl/phys_reg_file.sv \
+  ../rtl/rename_table.sv \
+  ../rtl/reservation_station.sv \
+  ../rtl/reorder_buffer.sv \
+  ../rtl/exec_units.sv \
+  ../rtl/cdb.sv \
+  ../rtl/ooo_top.sv \
+  ../assertions/ooo_sva.sv \
+  ../formal/tb_formal.sv
+[-- (VERI-1482)] Analyzing Verilog file '/mnt/apps/public/COE/cadence_apps/jasper_2025.12p002/lib/verilog/packages/std/std.sv' into library 'std'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/ooo_pkg.sv'
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(4): parameter 'NUM_ARCH_REGS' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(5): parameter 'NUM_PHYS_REGS' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(6): parameter 'ROB_DEPTH' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(7): parameter 'RS_DEPTH' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(8): parameter 'DATA_WIDTH' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(9): parameter 'ROB_TAG_W' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(10): parameter 'PHYS_TAG_W' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(11): parameter 'ARCH_TAG_W' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(78): parameter 'ALU_LATENCY' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(79): parameter 'MUL_LATENCY' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(80): parameter 'MEM_LATENCY' declared inside package 'ooo_pkg' shall be treated as localparam
+[WARN (VERI-2418)] ../rtl/ooo_pkg.sv(85): parameter 'FREE_LIST_INIT' declared inside package 'ooo_pkg' shall be treated as localparam
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/arch_reg_file.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/phys_reg_file.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/rename_table.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/reservation_station.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/reorder_buffer.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/exec_units.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/cdb.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../rtl/ooo_top.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../assertions/ooo_sva.sv'
+[-- (VERI-1482)] Analyzing Verilog file '../formal/tb_formal.sv'
+% 
+% # ─── Elaborate ───────────────────────────────────────────────
+% elaborate -top tb_formal -bbox_mul 32
+INFO (ISW003): Top module name is "tb_formal".
+[INFO (HIER-8002)] ../formal/tb_formal.sv(70): Disabling old hierarchical reference handler
+[INFO (VERI-1018)] ../rtl/rename_table.sv(7): compiling module 'rename_table'
+[INFO (VERI-1018)] ../rtl/phys_reg_file.sv(6): compiling module 'phys_reg_file'
+[INFO (VERI-1018)] ../rtl/reservation_station.sv(7): compiling module 'reservation_station'
+[INFO (VERI-1018)] ../rtl/reorder_buffer.sv(7): compiling module 'reorder_buffer'
+[WARN (VERI-1209)] ../rtl/reorder_buffer.sv(83): expression size 32 truncated to fit in target size 5
+[WARN (VERI-1209)] ../rtl/reorder_buffer.sv(96): expression size 32 truncated to fit in target size 5
+[INFO (VERI-1018)] ../rtl/exec_units.sv(5): compiling module 'exec_units'
+[INFO (VERI-1018)] ../rtl/cdb.sv(5): compiling module 'cdb'
+[INFO (VERI-1018)] ../rtl/arch_reg_file.sv(6): compiling module 'arch_reg_file'
+[INFO (VERI-1018)] ../rtl/ooo_top.sv(5): compiling module 'ooo_top'
+[WARN (VERI-1209)] ../rtl/ooo_top.sv(76): expression size 32 truncated to fit in target size 4
+[INFO (VERI-1018)] ../assertions/ooo_sva.sv(3): compiling module 'ooo_sva'
+[INFO (VERI-1018)] ../formal/tb_formal.sv(3): compiling module 'tb_formal'
+INFO (INL208): Elaboration synthesis summary:
+  Single run mode                         On
+  Advanced Incremental run mode           Off
+  Late hierarchical reference connection  On
+  Number of analyzed Verilog modules      12 (12 synthesized)
+  Number of analyzed VHDL entities        0 (0 synthesized)
+  Number of analyzed files                12  
+  Number of netlists                      12 (2 packages) (0 loaded from cache)
+  Pipeline                                On (10 pipelined netlists)
+WARNING (WNL018): ../rtl/exec_units.sv(60): multiplication operator mult_32u_32u (size 64) automatically blackboxed.
+    Use the "elaborate -bbox_mul" command to prevent automatic blackboxing.
+INFO (INL003): Clearing all state information (assumes, stopats, and so forth).
+tb_formal
+[<embedded>] % 
+[<embedded>] % # ─── Clock and reset ─────────────────────────────────────────
+[<embedded>] % clock clk
+[<embedded>] % reset -expression {!rst_n}
+INFO (IPM031): Clearing proof results of all properties.
+INFO (IRS006): Current reset condition is "rst_n".
+[<embedded>] % 
+[<embedded>] % # ─── Prove ───────────────────────────────────────────────────
+[<embedded>] % set_prove_time_limit 300s
+[<embedded>] % prove -all
+Bcustom1: Custom engine code is hT3Nm7hPr1Vp3Di1Ra2USNIGL4JypRnLKLAdF6JAyuavO2JfGCiY9OZJhcAcOUnLx5xwNdhILGrAWX9s+z2WDkKwNR7tAfClBEjRFVQeq6DU54boFgEA
+Mpcustom2: Custom engine code is hT3NZbhP9fmY2AbBQnsjfOxn6c+6e6yL+/e8fZFmaQrnlgEA
+Ncustom3: Custom engine code is hT3Ng7hPPfiYQOTDZ3qhYOwGAM51eA+J/FjkM5shLioAsqhgLR4Ft+O1BuKG6ilQ83B9tLXSl+CwjiTMAQA
+AMcustom4: Custom engine code is hT3Ng7hP/feYQOTDZ3qhYOwGAM51eA+J/FjkM5shLioAsqhgLR4Ft+O1BuKG6ilQ83B9tLXSmmqwm7g9AQA
+INFO (IPF036): Starting proof on task: "<embedded>", 29 properties to prove with 0 already proven/unreachable
+INFO (IRS029): Starting reset analysis: phase 1 of 4.
+INFO (IRS030): Running reset analysis: phase 2 of 4.
+INFO (IRS031): Running reset analysis: phase 3 of 4.
+INFO (IRS020): Starting the reset analysis simulation with a limit of 100 iterations (phase 4 of 4).
+INFO (ISIM006): Running simulation: {mode = single, probe = all}.
+INFO (IRS024): Reset iterations 0 to 4 analyzed.
+INFO (ISIM008): Simulation is processing trace data. Total number of nets in analysis 2859.
+INFO (IRS018): Reset analysis simulation executed for 3 iterations. Assigned values for 3753 of 3753 design flops, 0 of 0 design latches, 37 of 37 internal elements.
+INFO (IRS039): Reset analysis complete.
+INFO (IPF031): Settings used for proof thread 2:
+    orchestration                      = on
+    time_limit                         = 300s
+    per_property_time_limit            = 1s * 10 ^ scan
+    engine_mode                        = auto
+    proofgrid_per_engine_max_jobs      = 1
+    max engine jobs                    = auto
+    proofgrid_mode                     = local
+    proofgrid_cloud_file_upload        = auto
+    proofgrid_restarts                 = 10
+2.0.PRE: A proof was found: No trace exists. [0.00 s]
+INFO (IPF057): 2.0.PRE: The property "tb_formal.u_sva.a_cdb_tag_valid" was proven in 0.00 s.
+AMcustom5: Custom engine code is hT3N1rhP11/52HrFRS21ROp2LOjVTgPvT8L8BGXHgLhaIuqtT4nARFjUqrBL+7pLmaTOzBepZW/Jm8SSrHDybSQtoNiO3y43wk+dEoWlsZizu97Fih6O6lPVG/LpWP5SsUPwlGagLNa1FKEFvwVXyX7//8prySbvSxIHXr5er+z4RAEA
+Ncustom6: Custom engine code is hT3OXrhPByJp3TrFSTLhUmMH4KVtJgmTCnNDF46yMXOKY48m4LS5nE7yBzFjA7kDuwO/GhGUpEPiky3p3wmPn3dJZHxFMsafSoObRzSC+tn7sEY0WbTdZ/FV4hL3MYH/b1CIUvXSWR4wqEoVLsmMOD4xIPT4lI1LO6ZCO7PnnWQuLwetnvKlrXx6wCW/A+x+enqslg1YPobi4wEF/EvbzOvcTYdJvl2s4H2yZg2b2ofAVN5WvhWk1HoBAA
+ADcustom7: Custom engine code is hT3Nv7hPv1752HrFRa2kROx2f/ECJeZB2AZsLdlO8VwmIuqtT4nIDFXclhg+O+o+DMmQCekbheGk0kK28laA9gaOFDXsQp29J3X615HY1IPHJWd6FUFvCHjO+p1k652b5JJvZlShNpGlGSXAiQe/mEAj6tEBAA
+2.0.PRE: A proof was found: No trace exists. [0.00 s]
+Tricustom8: Custom engine code is hT3Nu7hPt1752DvFRa0kNDiyIV97VyejwM9C/jCLJjdPvusZONHY42VYUy0Q1ZotnhcVtNc56tJ5wbxv6V2+XpdsaSlHck5vfnbYjdwj1OECy9U+7oSQ0SZE3g5ayD+Phuh4odCJTjeKa2k4elM9ldQfkAEA
+INFO (IPF057): 2.0.PRE: The property "tb_formal.u_sva.a_commit_arch_dst_valid" was proven in 0.00 s.
+Gcustom9: Custom engine code is hT3NibhPDfeYQADBZnYcglOvK9Pfd7EOeniIqP8jNsyIqInncipMGcUXqAadachREE9F2PwhBUZUNw5kHnd4JdXkamORRgEA
+C2custom10: Custom engine code is hT3NirhPjfWYQADBZnYcglOvK9Pfd7EOeniIqP8jNsyIqInncgkrYMMXCYbdK0dUjZIF9d4cJ0rHoBDjwVLBKuG86XYVV00BAA
+AGcustom11: Custom engine code is hT3NirhP/fmYQADBZnYcglOvK9Pfd7EOeniIqP8jNsyIqInnckcwYMMXCYbdK0dUjZIF9d4cJ0rHoBDjwVLBKuHEZnZByh0BAA
+Bcustom12: Custom engine code is hT3NjrhPDfiYQADBZnYcglOvK9PfWxFtenjIyBqfrgr7if/jL/yPOuK1BAflEcW0DxNH2eDIoezN2gxlQFg81RZtiWXh7aiTAidvAQA
+2.0.PRE: A proof was found: No trace exists. [0.00 s]
+INFO (IPF057): 2.0.PRE: The property "tb_formal.u_sva.a_rob_empty_consistent" was proven in 0.00 s.
+2: Found proofs for 3 properties in preprocessing
+Ncustom13: Custom engine code is hT3NR7hPByFp3TrFSTLhUmMH4KWtJglTyV/c51BHEeZWamnJv767nE6PCak26bd3gf3XGN3rIRheufhDieCJQVISo+gNYUKhiUedBKGtsP/a18svAnlMJZudHxDFwK5ufsyoxsIyiAeSY2oi3tEuoDHr5gw42DFKAG3PqO3CEsl8Azzdt3pl5nGA1Ifv2H02eYsFzWb/nfp8PMb3F0krE/EgBcm8TD9Div8BAA
+2: Using multistage preprocessing
+2: Starting reduce
+Tricustom14: Custom engine code is hT3Nu7hP3fiYQADBZnYcglNHp9bfd7EOeniIqP/ji8sGLQu8yhsFO+wxJ+O+R0bU8g/IewXFomyos+viQnWc2xYNYmMqpo3i40O7DaZR7qfp4YqNx26KRvQ/qx0BAA
+2: Finished reduce in 0.004s
+2.0.PRE: Performing Proof Simplification...
+2.0.Hp: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.Hp: Proof Simplification Iteration 1	[0.00 s]
+2.0.PRE: A proof was found: No trace exists. [0.00 s]
+INFO (IPF057): 2.0.PRE: The property "tb_formal.u_sva.a_rs_empty_consistent" was proven in 0.00 s.
+2.0.Hp: A max_length bound was found. The shortest trace is no longer than 1 cycles. [0.00 s]
+INFO (IPF008): 2.0.Hp: A max_length bound of 1 was found for the property "tb_formal.u_sva.a_reset_rob_empty:precondition1" in 0.00 s.
+2.0.Hp: A max_length bound was found. The shortest trace is no longer than 1 cycles. [0.00 s]
+INFO (IPF008): 2.0.Hp: A max_length bound of 1 was found for the property "tb_formal.u_sva.a_reset_rs_empty:precondition1" in 0.00 s.
+2.0.Hp: A max_length bound was found. The shortest trace is no longer than 1 cycles. [0.00 s]
+INFO (IPF008): 2.0.Hp: A max_length bound of 1 was found for the property "tb_formal.u_sva.a_rob_empty_consistent:precondition1" in 0.00 s.
+2.0.Hp: A max_length bound was found. The shortest trace is no longer than 1 cycles. [0.00 s]
+INFO (IPF008): 2.0.Hp: A max_length bound of 1 was found for the property "tb_formal.u_sva.a_rs_empty_consistent:precondition1" in 0.00 s.
+2.0.Hp: Proof Simplification Iteration 2	[0.00 s]
+2.0.PRE: A proof was found: No trace exists. [0.00 s]
+INFO (IPF057): 2.0.PRE: The property "tb_formal.u_sva.a_commit_needs_rob" was proven in 0.00 s.
+2.0.Hp: Proof Simplification Iteration 3	[0.00 s]
+2.0.PRE: A proof was found: No trace exists. [0.00 s]
+INFO (IPF057): 2.0.PRE: The property ":noDeadEnd" was proven in 0.00 s.
+    Use check_assumptions -show -dead_end to show this property in the property table.
+2.0.PRE: A proof was found: No trace exists. [0.00 s]
+INFO (IPF057): 2.0.PRE: The property ":noConflict" was proven in 0.00 s.
+    Use check_assumptions -show to show this property in the property table.
+INFO (IPF047): 2.0.PRE: The cover property ":live" was covered in 1 cycles in 0.00 s.
+    Use check_assumptions -show -live to show this property in the property table.
+2.0.PRE: Proof Simplification completed in 0.01 s
+2.0.Hp: Identified and disabled 7 duplicated targets.
+2: About to start ProofGrid in its own thread with a limit of 10000 pending notifications and a limit of 10 traces.
+2: ============================= ProofGrid (v3) start =============================
+2: ProofGrid usable level: 17
+2: Initial ProofGrid level: 1
+2: ProofGrid is starting event handling
+2: Computed task hash in 0.00s
+2.0.Hp: Proofgrid shell started at 357376@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2: ProofGrid usable level: 17
+2.0.Hp: Connected successfully after 0.00s.
+2: ProofGrid usable level: 17
+2: ProofGrid usable level: 17
+2.0.Ht: Proofgrid shell started at 357399@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2: ProofGrid usable level: 4294967295
+2.0.Ht: Connected successfully after 0.00s.
+2.0.Hp: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2: ProofGrid usable level: 4294967295
+2.0.Bm: Proofgrid shell started at 357400@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2.0.Hp: A proof was found: No trace exists. [0.05 s]
+INFO (IPF057): 2.0.Hp: The property "tb_formal.u_sva.a_no_dispatch_rob_full" was proven in 0.00 s.
+2.0.Hp: A proof was found: No trace exists. [0.05 s]
+INFO (IPF057): 2.0.Hp: The property "tb_formal.u_sva.a_no_dispatch_rs_full" was proven in 0.00 s.
+2.0.Bm: Connected successfully after 0.00s.
+2.0.Hp: A proof was found: No trace exists. [0.05 s]
+INFO (IPF057): 2.0.Hp: The property "tb_formal.u_sva.a_free_count_max" was proven in 0.01 s.
+2.0.Hp: A proof was found: No trace exists. [0.05 s]
+INFO (IPF057): 2.0.Hp: The property "tb_formal.u_sva.a_stall_persistent" was proven in 0.01 s.
+2.0.Hp: Trace Attempt  1	[0.05 s]
+2.0.Hp: A trace with 1 cycles was found. [0.05 s]
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal._assume_1:precondition1" was covered in 1 cycles in 0.41 s.
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal.u_sva.a_reset_rob_empty:precondition1" was covered in 1 cycles in 0.41 s.
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal.u_sva.a_rob_empty_consistent:precondition1" was covered in 1 cycles in 0.41 s.
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal.u_sva.a_rs_empty_consistent:precondition1" was covered in 1 cycles in 0.41 s.
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal._assume_2:precondition1" was covered in 1 cycles in 0.41 s.
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal._assume_3:precondition1" was covered in 1 cycles in 0.41 s.
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal._assume_4:precondition1" was covered in 1 cycles in 0.41 s.
+INFO (IPF047): 2.0.Hp: The cover property "tb_formal.u_sva.a_reset_rs_empty:precondition1" was covered in 1 cycles in 0.41 s.
+2.0.Mpcustom2: Proofgrid shell started at 357445@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2.0.Mpcustom2: Connected successfully after 0.00s.
+2.0.Hp: A proof was found: No trace exists. [0.10 s]
+INFO (IPF057): 2.0.Hp: The property "tb_formal.u_sva.a_rob_count_max" was proven in 0.41 s.
+2.0.Hp: Trace Attempt  2	[0.10 s]
+2.0.Hp: A trace with 2 cycles was found. [0.10 s]
+INFO (IPF055): 2.0.Hp: A counterexample (cex) with 2 cycles was found for the property "tb_formal.u_sva.a_reset_rob_empty" in 0.46 s.
+INFO (IPF055): 2.0.Hp: A counterexample (cex) with 2 cycles was found for the property "tb_formal.u_sva.a_reset_rs_empty" in 0.46 s.
+2.0.L: Proofgrid shell started at 357471@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2.0.N: Proofgrid shell started at 357478@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2.0.Oh: Proofgrid shell started at 357466@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2.0.L: Connected successfully after 0.00s.
+2.0.AM: Proofgrid shell started at 357480@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2.0.B: Proofgrid shell started at 357479@grendel53.ece.ncsu.edu(local) jg_357298_grendel53.ece.ncsu.edu_1
+2.0.Ht: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.Ht: Trace Attempt  1	[0.04 s]
+2.0.Ht: Trace Attempt  2	[0.04 s]
+2.0.Ht: Trace Attempt  3	[0.04 s]
+2.0.B: Connected successfully after 0.00s.
+2.0.Ht: A trace with 3 cycles was found. [0.04 s]
+INFO (IPF047): 2.0.Ht: The cover property "tb_formal.u_sva.a_cdb_tag_valid:precondition1" was covered in 3 cycles in 0.06 s.
+2.0.AM: Connected successfully after 0.00s.
+2.0.Ht: Trace Attempt  4	[0.05 s]
+2.0.Ht: A trace with 4 cycles was found. [0.05 s]
+INFO (IPF047): 2.0.Ht: The cover property "tb_formal.u_sva.a_commit_needs_rob:precondition1" was covered in 4 cycles in 0.12 s.
+INFO (IPF047): 2.0.Ht: The cover property "tb_formal.u_sva.a_commit_arch_dst_valid:precondition1" was covered in 4 cycles in 0.12 s.
+INFO (IPF047): 2.0.Ht: The cover property "tb_formal.u_sva.c_commit_seen" was covered in 4 cycles in 0.12 s.
+2.0.Oh: Connected successfully after 0.00s.
+2.0.Ht: Trace Attempt  5	[0.05 s]
+2.0.B: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.Ht: A trace with 5 cycles was found. [0.05 s]
+INFO (IPF047): 2.0.Ht: The cover property "tb_formal.u_sva.c_cdb_conflict" was covered in 5 cycles in 0.18 s.
+2.0.N: Connected successfully after 0.00s.
+2.0.AM: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.B: Next scan (0) will use per property time limit: 1s * 10 ^ 0 = 1s
+2.0.B: Starting proof for property "tb_formal.u_sva.a_no_dispatch_rob_full:precondition1"	[0.00 s].
+2.0.B: Starting proof for property "tb_formal.u_sva.c_rob_full"	[0.00 s].
+2.0.AM: Next scan (0) will use per property time limit: 1s * 10 ^ 0 = 1s
+2.0.AM: Starting proof for property "tb_formal.u_sva.a_no_dispatch_rob_full:precondition1"	[0.00 s].
+2.0.AM: Starting proof for property "tb_formal.u_sva.c_rob_full"	[0.00 s].
+2.0.B: Trace Attempt  1	[0.00 s]
+2.0.N: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.AM: Trace Attempt  1	[0.00 s]
+2.0.AM: Trace Attempt  2	[0.00 s]
+2.0.B: Trace Attempt  2	[0.00 s]
+2.0.AM: Trace Attempt  3	[0.00 s]
+2.0.N: Next scan (0) will use per property time limit: 1s * 10 ^ 0 = 1s
+2.0.N: Starting proof for property "tb_formal.u_sva.a_no_dispatch_rob_full:precondition1"	[0.00 s].
+2.0.N: Starting proof for property "tb_formal.u_sva.c_rob_full"	[0.00 s].
+2.0.Bm: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.N: Trace Attempt  1	[0.00 s]
+2.0.B: Trace Attempt  3	[0.00 s]
+2.0.AM: Trace Attempt  4	[0.00 s]
+2.0.AM: Trace Attempt  5	[0.00 s]
+2.0.N: Trace Attempt  2	[0.00 s]
+2.0.N: Trace Attempt  3	[0.00 s]
+2.0.Bm: Trace Attempt  1	[0.04 s]
+2.0.Bm: Trace Attempt  2	[0.04 s]
+2.0.B: Trace Attempt  4	[0.00 s]
+2.0.Bm: Trace Attempt  3	[0.04 s]
+2.0.AM: Trace Attempt  1	[0.01 s]
+2.0.N: Trace Attempt  3	[0.00 s]
+2.0.Bm: Trace Attempt  4	[0.05 s]
+2.0.AM: Trace Attempt  2	[0.01 s]
+2.0.B: Trace Attempt  5	[0.01 s]
+2.0.AM: Trace Attempt  3	[0.01 s]
+2.0.N: Trace Attempt  4	[0.01 s]
+2.0.N: Trace Attempt  5	[0.01 s]
+2.0.Bm: Trace Attempt  5	[0.05 s]
+2.0.AM: Trace Attempt  5	[0.01 s]
+2.0.N: Trace Attempt  1	[0.01 s]
+2.0.N: Trace Attempt  2	[0.01 s]
+2.0.N: Trace Attempt  3	[0.01 s]
+2.0.N: Trace Attempt  5	[0.01 s]
+2.0.AM: Trace Attempt  1	[0.03 s]
+2.0.AM: Trace Attempt  2	[0.04 s]
+2.0.AM: Trace Attempt  3	[0.04 s]
+2: ProofGrid is temporarily paused because there are too many pending traces.
+2: ProofGrid is resuming to work after pausing for 0.29s. The amount of pending traces decreased.
+2.0.Ht: Trace Attempt 11	[0.06 s]
+2.0.Ht: A trace with 11 cycles was found. [0.09 s]
+INFO (IPF047): 2.0.Ht: The cover property "tb_formal.u_sva.a_no_dispatch_rs_full:precondition1" was covered in 11 cycles in 0.24 s.
+2: ProofGrid is temporarily paused because there are too many pending traces.
+2: ProofGrid is resuming to work after pausing for 0.22s. The amount of pending traces decreased.
+2.0.Bm: Trace Attempt 17	[0.15 s]
+2.0.Bm: A trace with 17 cycles was found. [0.19 s]
+INFO (IPF047): 2.0.Bm: The cover property "tb_formal.u_sva.a_no_dispatch_rob_full:precondition1" was covered in 17 cycles in 0.12 s.
+INFO (IPF047): 2.0.Bm: The cover property "tb_formal.u_sva.c_rob_full" was covered in 17 cycles in 0.12 s.
+2.0.Bm: A trace with 17 cycles was found. [0.19 s]
+INFO (IPF047): 2.0.Bm: The cover property "tb_formal.u_sva.a_stall_persistent:precondition1" was covered in 17 cycles in 0.18 s.
+INFO (IPF144): 2: Initiating shutdown of proof [0.73 s]
+2.0.Ht: Requesting engine job to terminate
+2.0.Hp: Requesting engine job to terminate
+2.0.Bm: Requesting engine job to terminate
+2.0.Mpcustom2: Requesting engine job to terminate
+2.0.Oh: Requesting engine job to terminate
+2.0.L: Requesting engine job to terminate
+2.0.N: Requesting engine job to terminate
+2.0.B: Requesting engine job to terminate
+2.0.AM: Requesting engine job to terminate
+2.0.Bm: All properties determined. [0.19 s]
+2.0.Mpcustom2: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.Mpcustom2: Trace Attempt  1	[0.04 s]
+2.0.Mpcustom2: Trace Attempt  2	[0.04 s]
+2.0.Mpcustom2: Trace Attempt  3	[0.08 s]
+2.0.Mpcustom2: Trace Attempt  3	[0.08 s]
+2.0.Mpcustom2: Trace Attempt  4	[0.08 s]
+2.0.Mpcustom2: Trace Attempt  5	[0.09 s]
+2.0.Mpcustom2: Trace Attempt  4	[0.09 s]
+2.0.Mpcustom2: Trace Attempt  5	[0.09 s]
+2.0.L: clocks: 1, declared: 1, looping: 0, posedge: 1, negedge: 0, noedge: 0, bothedge: 0
+2.0.L: Using trace diversification with seed 1 (0.05)
+2.0.L: Using LRU state removal heuristic
+2.0.L: Using states from traces to { (reset) }
+2.0.L: Trace Attempt  3	[0.05 s]
+2.0.L: Using states from traces to { tb_formal.u_sva.a_cdb_tag_valid:precondition1 (2) }
+2.0.L: Trace Attempt  3	[0.05 s]
+2.0.L: Using states from traces to { tb_formal.u_sva.a_commit_needs_rob:precondition1 (3) }
+2.0.L: Trace Attempt  3	[0.06 s]
+2.0.L: Trace Attempt  4	[0.06 s]
+2.0.L: Trace Attempt  5	[0.06 s]
+2.0.L: Using states from traces to { tb_formal.u_sva.c_cdb_conflict (7) }
+2.0.L: Trace Attempt  3	[0.07 s]
+2.0.L: Trace Attempt  4	[0.08 s]
+2.0.L: Trace Attempt  5	[0.08 s]
+2.0.L: Using states from traces to { tb_formal.u_sva.a_no_dispatch_rs_full:precondition1 (14) }
+2.0.L: Trace Attempt  3	[0.13 s]
+2.0.L: Trace Attempt  4	[0.13 s]
+2.0.L: Trace Attempt  5	[0.14 s]
+2.0.N: Trace Attempt 17	[0.15 s]
+2.0.N: Stopped processing property "tb_formal.u_sva.a_no_dispatch_rob_full:precondition1"	[0.18 s].
+2.0.N: Stopped processing property "tb_formal.u_sva.c_rob_full"	[0.18 s].
+2.0.B: Trace Attempt 17	[0.11 s]
+2.0.B: Stopped processing property "tb_formal.u_sva.a_no_dispatch_rob_full:precondition1"	[0.18 s].
+2.0.B: Stopped processing property "tb_formal.u_sva.c_rob_full"	[0.18 s].
+2.0.AM: Trace Attempt  5	[0.04 s]
+2.0.Hp: Trace Attempt  3	[0.60 s]
+2.0.Hp: Trace Attempt  4	[0.60 s]
+2.0.Hp: Trace Attempt  5	[0.60 s]
+2.0.Ht: Trace Attempt 12	[0.09 s]
+2.0.Ht: Trace Attempt 17	[0.13 s]
+2.0.Ht: All properties determined. [0.47 s]
+2.0.N: All properties determined. [0.55 s]
+2.0.B: All properties determined. [0.56 s]
+2.0.Oh: Interrupted. [0.52 s]
+2.0.N: Exited with Success (@ 0.74 s)
+2: ProofGrid usable level: 0
+2.0.Ht: Exited with Success (@ 0.74 s)
+2.0.Bm: Exited with Success (@ 0.74 s)
+2.0.Oh: Exited with Success (@ 0.74 s)
+2.0.B: Exited with Success (@ 0.74 s)
+2.0.Mpcustom2: Trace Attempt 11	[0.51 s]
+2.0.Mpcustom2: All properties determined. [0.00 s]
+2.0.L: Trace Attempt 144	[0.53 s]
+2.0.L: All properties determined. [0.00 s]
+2.0.AM: Trace Attempt 17	[0.07 s]
+2.0.Mpcustom2: Exited with Success (@ 0.75 s)
+2.0.L: Exited with Success (@ 0.75 s)
+2.0.AM: Stopped processing property "tb_formal.u_sva.a_no_dispatch_rob_full:precondition1"	[0.18 s].
+2.0.AM: Stopped processing property "tb_formal.u_sva.c_rob_full"	[0.18 s].
+2.0.AM: All properties determined. [0.57 s]
+2.0.AM: Exited with Success (@ 0.76 s)
+2.0.Hp: Interrupted (multi)
+2.0.Hp: Trace Attempt 11	[0.60 s]
+2.0.Hp: All properties determined. [0.00 s]
+2: ProofGrid usable level: 0
+2.0.Hp: Exited with Success (@ 0.88 s)
+2: --------------------------------------------------------------
+ProofGrid Summary (utilization 87.82 %)
+--------------------------------------------------------------
+     engines started                               :     9
+     engine jobs started                           :     9
+
+    Time in state (seconds)
+    --------------------------------------------
+               Pending     Running        Dead
+    --------------------------------------------
+    min           0.00        0.00        0.00
+    mean          0.08        0.58        0.00
+    median        0.08        0.56        0.00
+    max           0.12        0.68        0.00
+    sum           0.72        5.20        0.00
+
+    Data read    : 146.72 kiB
+    Data written : 5.70 kiB
+
+INFO (IPF180): 2: ProofGrid utilization: 87.82% slot-seconds: 5.20
+2: ProofGrid usable level: 0
+2: All pending notifications were processed.
+2: ProofGrid was paused 2 times for a total of 0.514 seconds out of 1.04228 seconds of proof time.
+INFO (IPF059): 2: Completed proof on task: "<embedded>"
+
+==============================================================
+SUMMARY
+==============================================================
+           Properties Considered              : 29
+                 assertions                   : 12
+                  - proven                    : 10 (83.3333%)
+                  - bounded_proven (user)     : 0 (0%)
+                  - bounded_proven (auto)     : 0 (0%)
+                  - marked_proven             : 0 (0%)
+                  - cex                       : 2 (16.6667%)
+                  - ar_cex                    : 0 (0%)
+                  - undetermined              : 0 (0%)
+                  - unknown                   : 0 (0%)
+                  - error                     : 0 (0%)
+                 covers                       : 17
+                  - unreachable               : 0 (0%)
+                  - bounded_unreachable (user): 0 (0%)
+                  - covered                   : 17 (100%)
+                  - ar_covered                : 0 (0%)
+                  - undetermined              : 0 (0%)
+                  - unknown                   : 0 (0%)
+                  - error                     : 0 (0%)
+determined
+[<embedded>] % 
+[<embedded>] % # ─── Reports ─────────────────────────────────────────────────
+[<embedded>] % set fp [open ./reports/summary.rpt w]
+file45
+[<embedded>] % puts $fp [report -summary]
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2025.12p002 64 bits for Linux64 4.18.0-372.26.1.el8_6.x86_64
+    Host Name: grendel53.ece.ncsu.edu
+    User Name: idatta2
+    Printed on: Wednesday, Jun 3, 2026 08:24:22 AM EDT
+    Working Directory: /mnt/ncsudrive/i/idatta2/ooo_engine_uvm/formal
+
+
+==============================================================
+SUMMARY
+==============================================================
+    Total Tasks           : 1
+    Total Properties      : 33
+          assumptions     : 4                   
+           - approved     : 0                   ( 0.0% )
+           - temporary    : 4                   ( 100.0% )
+          assertions      : 12                  
+           - proven       : 10                  ( 83.3% )
+           - marked_proven: 0                   ( 0.0% )
+           - cex          : 2                   ( 16.7% )
+           - ar_cex       : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+          covers          : 17                  
+           - unreachable  : 0                   ( 0.0% )
+           - covered      : 17                  ( 100.0% )
+           - ar_covered   : 0                   ( 0.0% )
+           - undetermined : 0                   ( 0.0% )
+           - unprocessed  : 0                   ( 0.0% )
+           - error        : 0                   ( 0.0% )
+[<embedded>] % close $fp
+[<embedded>] % 
+[<embedded>] % set fp [open ./reports/results.rpt w]
+file45
+[<embedded>] % puts $fp [report -results]
+
+==============================================================
+    Jasper Verification Results
+==============================================================
+    2025.12p002 64 bits for Linux64 4.18.0-372.26.1.el8_6.x86_64
+    Host Name: grendel53.ece.ncsu.edu
+    User Name: idatta2
+    Printed on: Wednesday, Jun 3, 2026 08:24:22 AM EDT
+    Working Directory: /mnt/ncsudrive/i/idatta2/ooo_engine_uvm/formal
+
+
+==============================================================
+RESULTS
+==============================================================
+
+------------------------------------------------------------------------------------------------------------------
+       Name                                                      |    Result    |  Engine  |  Bound  |  Time    
+------------------------------------------------------------------------------------------------------------------
+
+---[ <embedded> ]-------------------------------------------------------------------------------------------------
+[1]   tb_formal._assume_1:precondition1                               covered         Hp            1    0.413 s      
+[2]   tb_formal._assume_2:precondition1                               covered         Hp            1    0.413 s      
+[3]   tb_formal._assume_3:precondition1                               covered         Hp            1    0.413 s      
+[4]   tb_formal._assume_4:precondition1                               covered         Hp            1    0.413 s      
+[5]   tb_formal.u_sva.a_no_dispatch_rob_full                          proven          Hp     Infinite    0.004 s      
+[6]   tb_formal.u_sva.a_no_dispatch_rob_full:precondition1            covered         Bm           17    0.119 s      
+[7]   tb_formal.u_sva.a_no_dispatch_rs_full                           proven          Hp     Infinite    0.004 s      
+[8]   tb_formal.u_sva.a_no_dispatch_rs_full:precondition1             covered         Ht           11    0.236 s      
+[9]   tb_formal.u_sva.a_rob_count_max                                 proven          Hp     Infinite    0.414 s      
+[10]  tb_formal.u_sva.a_free_count_max                                proven          Hp     Infinite    0.007 s      
+[11]  tb_formal.u_sva.a_commit_needs_rob                              proven          PRE    Infinite    0.000 s      
+[12]  tb_formal.u_sva.a_commit_needs_rob:precondition1                covered         Ht            4    0.118 s      
+[13]  tb_formal.u_sva.a_cdb_tag_valid                                 proven          PRE    Infinite    0.000 s      
+[14]  tb_formal.u_sva.a_cdb_tag_valid:precondition1                   covered         Ht            3    0.058 s      
+[15]  tb_formal.u_sva.a_commit_arch_dst_valid                         proven          PRE    Infinite    0.000 s      
+[16]  tb_formal.u_sva.a_commit_arch_dst_valid:precondition1           covered         Ht            4    0.118 s      
+[17]  tb_formal.u_sva.a_stall_persistent                              proven          Hp     Infinite    0.008 s      
+[18]  tb_formal.u_sva.a_stall_persistent:precondition1                covered         Bm           17    0.179 s      
+[19]  tb_formal.u_sva.a_reset_rob_empty                               cex             Hp            2    0.457 s      
+[20]  tb_formal.u_sva.a_reset_rob_empty:precondition1                 covered         Hp            1    0.413 s      
+[21]  tb_formal.u_sva.a_reset_rs_empty                                cex             Hp            2    0.457 s      
+[22]  tb_formal.u_sva.a_reset_rs_empty:precondition1                  covered         Hp            1    0.413 s      
+[23]  tb_formal.u_sva.a_rob_empty_consistent                          proven          PRE    Infinite    0.000 s      
+[24]  tb_formal.u_sva.a_rob_empty_consistent:precondition1            covered         Hp            1    0.413 s      
+[25]  tb_formal.u_sva.a_rs_empty_consistent                           proven          PRE    Infinite    0.000 s      
+[26]  tb_formal.u_sva.a_rs_empty_consistent:precondition1             covered         Hp            1    0.413 s      
+[27]  tb_formal.u_sva.c_rob_full                                      covered         Bm           17    0.119 s      
+[28]  tb_formal.u_sva.c_cdb_conflict                                  covered         Ht            5    0.177 s      
+[29]  tb_formal.u_sva.c_commit_seen                                   covered         Ht            4    0.118 s      
+[<embedded>] % close $fp
+[<embedded>] % exit -force
+INFO (IPL005): Received request to exit from the console.
+INFO (IPL014): Waiting for the Tcl-thread to exit.
+INFO: Waiting for proof threads to stop...
+INFO: Proof threads stopped.
+INFO (IPL018): The peak resident set memory use for this session was 0.487 GB.
+INFO (IPL015): The Tcl-thread exited with status 0.
+INFO (IPL016): Exiting the analysis session with status 0.

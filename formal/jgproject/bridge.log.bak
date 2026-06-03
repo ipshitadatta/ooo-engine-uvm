@@ -1,0 +1,225 @@
+2026-06-03 08:24:16: INFO (IBR0079): ===========System Information==========
+2026-06-03 08:24:16: INFO (IBR0080): Start date: 2026-06-03 12:24:16 UTC
+2026-06-03 08:24:16: INFO (IBR0081): Hostname: grendel53.ece.ncsu.edu
+2026-06-03 08:24:16: INFO (IBR0082): Host IP address(es): eno5(152.14.98.103)
+2026-06-03 08:24:16: INFO (IBR0083): Username: idatta2
+2026-06-03 08:24:16: INFO (IBR0086): Limit of open files: 1024
+2026-06-03 08:24:16: INFO (IBR0102): System Info:
+2026-06-03 08:24:16: INFO (IBR0103): 	Product Type : Red Hat Enterprise Linux 8.10 (Ootpa)
+2026-06-03 08:24:16: INFO (IBR0104): 	Kernel Type : linux
+2026-06-03 08:24:16: INFO (IBR0105): 	Kernel Version : 4.18.0-553.126.1.el8_10.x86_64
+2026-06-03 08:24:16: INFO (IBR0106): 	Machine ID : grendel53.ece.ncsu.edu
+2026-06-03 08:24:16: INFO (IBR0111): Memory Info:
+2026-06-03 08:24:16: INFO (IBR0112): 	Total memory: 527487 MB
+2026-06-03 08:24:16: INFO (IBR0113): 	Available memory: 521379 MB
+2026-06-03 08:24:16: INFO (IBR0107): CPU information:
+2026-06-03 08:24:16: INFO (IBR0108): 	Architecture : x86_64
+2026-06-03 08:24:16: INFO (IBR0110): 	 Model name: Intel(R) Xeon(R) Gold 6246R CPU @ 3.40GHz
+2026-06-03 08:24:16: INFO (IBR0109): 	Core count: 32
+2026-06-03 08:24:16: INFO (IBR0087): PID: 357282
+2026-06-03 08:24:16: INFO (IBR0088): =======================================
+2026-06-03 08:24:16: INFO (IBR0059): Bridge endpoint: ws://152.14.98.103:37385
+2026-06-03 08:24:16: INFO (IBR0053): Jasper endpoint: '152.14.98.103:44323'
+2026-06-03 08:24:19: INFO (IBR0051): Total connected Jasper proof threads: 1
+2026-06-03 08:24:19: INFO (IBR0054): Connecting to ws://152.14.98.103:37385
+2026-06-03 08:24:19: INFO (IBR0058): Total connected Bridge/Agent clients: 1
+2026-06-03 08:24:19: INFO (IBR0134): Total connected Bridge clients: 1
+2026-06-03 08:24:19: INFO (IBR0046): Protocol configuration: cb761deb , cb761deb
+2026-06-03 08:24:19: INFO (IBR0090): Service selected execution mode: Local
+2026-06-03 08:24:19: INFO (IBR0091): Proof Thread execution mode: Local
+2026-06-03 08:24:19: INFO (IBR0093): Is resource limit set: false
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 1
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 0
+2026-06-03 08:24:19: INFO (IBR0009): Final args are: 
+2026-06-03 08:24:19: INFO (IBR0054): Connecting to ws://152.14.98.103:37385
+2026-06-03 08:24:19: INFO (IBR0010): Worker ID is: a2d10ae3a8a247658b8f2dbdef0634e4
+2026-06-03 08:24:19: INFO (IBR0008): Total dispatched Local jobs: 1
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 0
+2026-06-03 08:24:19: INFO (IBR0058): Total connected Bridge/Agent clients: 2
+2026-06-03 08:24:19: INFO (IBR0056): Bridge is connected to bridge at URL ws://152.14.98.103:37385.
+2026-06-03 08:24:19: INFO (IBR0133): Total connected Agent clients: 1
+2026-06-03 08:24:19: INFO (IBR0046): Protocol configuration: cb761deb , cb761deb
+2026-06-03 08:24:19: INFO (IBR0022): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is Idle @ 1780489459
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:1:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0040): PPJ: starting the idle worker timer.
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 2
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:2:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 3
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 2
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:3:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0135): PPJ: no more idle workers. Idle workers timer stopped.
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 4
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 3
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:4:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 5
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 4
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:5:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 6
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 5
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:6:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 7
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 8
+2026-06-03 08:24:19: INFO (IBR0121): Total job requests received: 9
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 6
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:7:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 7
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:8:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:19: INFO (IBR0001): Received 1 job/s
+2026-06-03 08:24:19: INFO (IBR0013): PPJ: Number of UNSCHEDULED jobs is: 1
+2026-06-03 08:24:19: INFO (IBR0143): PPJ: Number of SEMI_SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0014): PPJ: Number of SCHEDULED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0015): PPJ: Number of RUNNING jobs is: 8
+2026-06-03 08:24:19: INFO (IBR0016): PPJ: Number of SUCCEEDED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0017): PPJ: Number of FAILED jobs is: 0
+2026-06-03 08:24:19: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: INFO (IBR0019): Workerpool: number of scheduled jobs - 1
+2026-06-03 08:24:19: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:19: WARNING (WBR0003): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is already in state Busy.
+2026-06-03 08:24:19: INFO (IBR0021): a2d10ae3a8a247658b8f2dbdef0634e4 will work on 1:9:796dcc98fcf149db8cb6ad0578cf98a1
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Oh: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.N: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Ht: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Bm: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.B: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Oh: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.N: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Ht: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Bm: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.B: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Mpcustom2: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Mpcustom2: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.L: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.L: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.AM: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.AM: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Hp: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0002): Workerpool: WorkerpoolIdleWorkerRequest received: clientToken: "2"
+poolId: "3d9af1deaa7219773e2cd638dcadc53f"
+workerId: "a2d10ae3a8a247658b8f2dbdef0634e4"
+
+2026-06-03 08:24:20: INFO (IBR0024): Got Idle worker message for worker(a2d10ae3a8a247658b8f2dbdef0634e4) with state: Busy
+2026-06-03 08:24:20: INFO (IBR0022): PPJ: worker with id: a2d10ae3a8a247658b8f2dbdef0634e4 is Idle @ 1780489460
+2026-06-03 08:24:20: INFO (IBR0018): Workerpool: unable to assign jobs.
+2026-06-03 08:24:20: INFO (IBR0019): Workerpool: number of scheduled jobs - 0
+2026-06-03 08:24:20: INFO (IBR0136): Workerpool: number of idle & busy workers- 1
+2026-06-03 08:24:20: INFO (IBR0040): PPJ: starting the idle worker timer.
+2026-06-03 08:24:20: INFO (IBR0025): PPJ: Number of PENDING workers is: 0
+2026-06-03 08:24:20: INFO (IBR0026): PPJ: Number of IDLE workers is: 1
+2026-06-03 08:24:20: INFO (IBR0027): PPJ: Number of BUSY workers is: 0
+2026-06-03 08:24:20: INFO (IBR0028): PPJ: Number of STOPPING JOB workers is: 0
+2026-06-03 08:24:20: INFO (IBR0029): PPJ: Number of TERMINATING workers is: 0
+2026-06-03 08:24:20: INFO (IBR0030): PPJ: Number of RESTART_REQUIRED workers is: 0
+2026-06-03 08:24:20: INFO (IBR0031): PPJ: Number of FAILED workers is: 0
+2026-06-03 08:24:20: INFO (IBR0032): PPJ: Number of SUCCEEDED workers is: 0
+2026-06-03 08:24:20: INFO (IBR0146): PPJ: Number of FORCED-TERMINATING workers is: 0
+2026-06-03 08:24:20: INFO (IBR0089): jg_357298_grendel53.ece.ncsu.edu_1.2.0.Hp: Exited with Success
+2026-06-03 08:24:20: INFO (IBR0052): Total disconnected Jasper proof threads: 1
+2026-06-03 08:24:21: INFO (IBR0023): PPJ: worker with ID: a2d10ae3a8a247658b8f2dbdef0634e4 has been Idle for 1 second.
+2026-06-03 08:24:21: INFO (IBR0116): WP: kill worker message received. Kill reason is: Worker has been Idle for more than 1 seconds.. Exiting...
+2026-06-03 08:24:21: INFO (IBR0047): Total disconnected Bridge/Agent clients: 1
+2026-06-03 08:24:21: INFO (IBR0035): PPJ: handling disconnected worker(a2d10ae3a8a247658b8f2dbdef0634e4) in TERMINATING state
+2026-06-03 08:24:21: INFO (IBR0135): PPJ: no more idle workers. Idle workers timer stopped.
+2026-06-03 08:24:22: INFO (IBR0128): Termination signal received (#2). Trying to exit.
+2026-06-03 08:24:22: INFO (IBR0124): Shutting down...
+2026-06-03 08:24:22: INFO (IBR0131): Jobs are finished and clients are disconnected.
+2026-06-03 08:24:22: INFO (IBR0132): Exiting with exit status 0.

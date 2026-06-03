@@ -1,0 +1,69 @@
+2026-06-03 08:36:05.515368 (358075) main____ INFO    ----------------------------------------
+2026-06-03 08:36:05.515398 (358075) main____ INFO    Jasper version info
+2026-06-03 08:36:05.515402 (358075) main____ INFO      tool      : Jasper 2025.12
+2026-06-03 08:36:05.515406 (358075) main____ INFO      version   : 2025.12p002 64 bits
+2026-06-03 08:36:05.515409 (358075) main____ INFO      build date: 2026.02.24 13:13:22 UTC
+2026-06-03 08:36:05.515411 (358075) main____ INFO    ----------------------------------------
+2026-06-03 08:36:05.515412 (358075) main____ INFO    Runtime info:
+2026-06-03 08:36:05.515414 (358075) main____ INFO      platform  : Linux 4.18.0-553.126.1.el8_10.x86_64 x86_64
+2026-06-03 08:36:05.515418 (358075) main____ INFO      hostname  : grendel53.ece.ncsu.edu
+2026-06-03 08:36:05.515422 (358075) main____ INFO      pid       : 358075
+2026-06-03 08:36:05.515423 (358075) main____ INFO      arguments : '-style' 'windows' '-batch' 'ooo_formal.tcl' '-allow_unsupported_OS'
+2026-06-03 08:36:05.515427 (358075) main____ INFO      locale    : UTF-8
+2026-06-03 08:36:05.515429 (358075) main____ INFO    ----------------------------------------
+2026-06-03 08:36:05.515430 (358075) main____ INFO    System resource limits info:
+2026-06-03 08:36:05.515433 (358075) main____ INFO      virtual memory: unlimited
+2026-06-03 08:36:05.515436 (358075) main____ INFO      cpu time      : unlimited
+2026-06-03 08:36:05.515441 (358075) main____ INFO      processes     : 2060335
+2026-06-03 08:36:05.515446 (358075) main____ INFO      stack size    : 8388608 B
+2026-06-03 08:36:05.515450 (358075) main____ INFO      core file size: 0 B
+2026-06-03 08:36:05.515452 (358075) main____ INFO      open files    : 1024
+2026-06-03 08:36:05.515455 (358075) main____ INFO      file size     : unlimited
+2026-06-03 08:36:05.515456 (358075) main____ INFO    ----------------------------------------
+2026-06-03 08:36:05.515458 (358075) main____ INFO    Memory statistics:
+2026-06-03 08:36:05.515461 (358075) main____ INFO      total physical memory  : 527487820 kB
+2026-06-03 08:36:05.515464 (358075) main____ INFO      free physical memory   : 515903948 kB
+2026-06-03 08:36:05.515466 (358075) main____ INFO      committed address space: 1781072 kB
+2026-06-03 08:36:05.515468 (358075) main____ INFO    ----------------------------------------
+2026-06-03 08:36:05.515994 (358075) main____ INFO    Important environment variables:
+2026-06-03 08:36:05.516003 (358075) main____ INFO      CDS_LIC_FILE       : '2101@cadence-lic.ece.ncsu.edu'
+2026-06-03 08:36:05.516006 (358075) main____ INFO      DISPLAY            : 'localhost:10.0'
+2026-06-03 08:36:05.516008 (358075) main____ INFO      JASPER_CPU_CHECK   : '1'
+2026-06-03 08:36:05.516010 (358075) main____ INFO      JASPER_INSTALL_DIR : '/mnt/apps/public/COE/cadence_apps/jasper_2025.12p002'
+2026-06-03 08:36:05.516012 (358075) main____ INFO      JASPER_KERNEL_CHECK: '1'
+2026-06-03 08:36:05.516014 (358075) main____ INFO      JASPER_OS_CHECK    : '0'
+2026-06-03 08:36:05.516016 (358075) main____ INFO      JASPER_PLATFORM    : 'Linux64'
+2026-06-03 08:36:05.516018 (358075) main____ INFO      LANG               : 'en_US.UTF-8'
+2026-06-03 08:36:05.516020 (358075) main____ INFO    ----------------------------------------
+2026-06-03 08:36:05.516058 (358075) lic_core INFO    Initializing license system ...
+2026-06-03 08:36:05.526902 (358094) lic_core INFO    [08:36:05.320945] Configured Lic search path (24.01-s003): 2101@cadence-lic.ece.ncsu.edu
+2026-06-03 08:36:05.589433 (358075) lic_core INFO    ... license system initialized.
+2026-06-03 08:36:05.589579 (358075) lic__man INFO    Claim 'fpv' for <ui>.
+2026-06-03 08:36:05.589603 (358075) lic_core INFO    (1) checking out 'jasper_fpv' ...
+2026-06-03 08:36:05.624254 (358075) lic_core INFO    ... (1) checkout failed (error: -5) ("FLEXnet ERROR(-5, 0, 0): No such feature exists.")
+2026-06-03 08:36:05.624298 (358075) lic_core INFO    (2) checking out 'jasper_fao' ...
+2026-06-03 08:36:05.664461 (358075) lic_core INFO    ... (2) checkout succeeded
+2026-06-03 08:36:05.686139 (358075) bridge__ INFO    Starting Jasper advanced job dispatch and management feature with id 'bridge_0' ...
+2026-06-03 08:36:05.692289 (358075) bridge__ INFO    Jasper advanced job dispatch and management feature started with id 'bridge_0'(pid: 358101)
+2026-06-03 08:36:05.987336 (358075) session_ INFO    Starting analysis session with session id 'session_0' (launcher: <local>) ...
+2026-06-03 08:36:05.988874 (358075) session_ INFO    Analysis session with session id 'session_0' started (pid: 358116)
+2026-06-03 08:36:07.149823 (358075) session_ INFO    Analysis session 'session_0' connected to the console (host: 127.0.0.1:41230)
+2026-06-03 08:36:07.757258 (358075) main____ INFO    Releasing console memory by request of analysis session 'session_0'.
+2026-06-03 08:36:07.757582 (358075) lic__man INFO    Unclaim everything for 'session_0'.
+2026-06-03 08:36:08.857113 (358075) lic__man INFO    Unclaim everything for 'session_0'.
+2026-06-03 08:36:08.959632 (358075) lic__man INFO    Claim 'fpv' for 'session_0'.
+2026-06-03 08:36:08.959651 (358075) lic__man INFO    Claim 'fpv' for 'session_0/prove-1'.
+2026-06-03 08:36:10.157626 (358075) lic__man INFO    Unclaim everything for 'session_0/prove-2'.
+2026-06-03 08:36:10.958990 (358075) lic__man INFO    Unclaim everything for 'session_0/prove-1'.
+2026-06-03 08:36:11.957070 (358075) lic__man INFO    Unclaim everything for 'session_0/prove-0'.
+2026-06-03 08:36:12.020659 (358075) main____ INFO    About to exit: request to exit with status 0 received from analysis session 'session_0'
+2026-06-03 08:36:12.264323 (358075) session_ INFO    Analysis session 'session_0' disconnected.
+2026-06-03 08:36:12.264437 (358075) lic__man INFO    Unclaim everything for 'session_0'.
+2026-06-03 08:36:12.420754 (358075) session_ INFO    Process for analysis session 'session_0' has exited with exit status '0'.
+2026-06-03 08:36:12.579390 (358075) bridge__ INFO    jg_bridge has exited with exit status '0'.
+2026-06-03 08:36:13.923795 (358075) lic_core INFO    (2) checkin jasper_fao
+2026-06-03 08:36:13.939579 (358075) lic_core INFO    Lic Summary:
+2026-06-03 08:36:13.939586 (358075) lic_core INFO      [08:36:13.415219] Cdslmd servers:2101@cadence-lic.ece.ncsu.edu
+2026-06-03 08:36:13.939588 (358075) lic_core INFO      [08:36:13.939513] Feature usage summary:
+2026-06-03 08:36:13.939590 (358075) lic_core INFO      [08:36:13.939513] jasper_fao
+2026-06-03 08:36:13.939642 (358075) main____ INFO    Exiting with status 0.
